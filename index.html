@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Calculadora responsiva desarrollada con JavaScript ECMAScript 6+ y Babel." />
+  <title>Nebula Calc · Babel + ES6</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="page-shell">
+    <section class="intro-panel">
+      <div class="badge">BABEL + ECMASCRIPT 6+</div>
+
+      <h1>Calcula con JavaScript moderno.</h1>
+
+      <p>
+        Proyecto desarrollado con sintaxis ECMAScript 6+ y procesado con Babel
+        para demostrar el uso de JavaScript moderno de forma compatible.
+      </p>
+
+      <div class="feature-list">
+        <div class="feature">
+          <span>01</span>
+          <div>
+            <strong>ECMAScript 6+</strong>
+            <small>Uso de const, let, funciones flecha, clases y template literals.</small>
+          </div>
+        </div>
+
+        <div class="feature">
+          <span>02</span>
+          <div>
+            <strong>Babel JS</strong>
+            <small>El código moderno puede transformarse a JavaScript compatible.</small>
+          </div>
+        </div>
+
+        <div class="feature">
+          <span>03</span>
+          <div>
+            <strong>Calculadora responsiva</strong>
+            <small>Suma, resta, multiplicación, división, historial y teclado.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator-card" aria-label="Calculadora">
+      <div class="calc-topbar">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <span>Nebula Calc</span>
+        </div>
+
+        <button id="clearHistory" class="history-clear" type="button">
+          Limpiar historial
+        </button>
+      </div>
+
+      <div class="display-wrap">
+        <div id="previousOperation" class="previous-operation">
+          Lista para calcular
+        </div>
+        <div id="display" class="display">0</div>
+      </div>
+
+      <div id="history" class="history-box">
+        <p class="history-placeholder">
+          Tus últimas operaciones aparecerán aquí.
+        </p>
+      </div>
+
+      <div class="keypad">
+        <button class="key utility" data-action="clear">AC</button>
+        <button class="key utility" data-action="delete">DEL</button>
+        <button class="key utility" data-value=".">.</button>
+        <button class="key operator" data-value="/">÷</button>
+
+        <button class="key number" data-value="7">7</button>
+        <button class="key number" data-value="8">8</button>
+        <button class="key number" data-value="9">9</button>
+        <button class="key operator" data-value="*">×</button>
+
+        <button class="key number" data-value="4">4</button>
+        <button class="key number" data-value="5">5</button>
+        <button class="key number" data-value="6">6</button>
+        <button class="key operator" data-value="-">−</button>
+
+        <button class="key number" data-value="1">1</button>
+        <button class="key number" data-value="2">2</button>
+        <button class="key number" data-value="3">3</button>
+        <button class="key operator" data-value="+">+</button>
+
+        <button class="key number" data-value="0">0</button>
+        <button class="key number" data-value="00">00</button>
+        <button class="key equal" data-action="equals">=</button>
+      </div>
+
+      <div class="signature">HTML + CSS + ECMAScript 6+ + Babel</div>
+    </section>
+  </main>
+
+  <div class="orb orb-one"></div>
+  <div class="orb orb-two"></div>
+
+  <!-- Babel Standalone procesa el código ES6+ del proyecto. -->
+<script src="dist/app.js"></script>
+
+</body>
+</html>

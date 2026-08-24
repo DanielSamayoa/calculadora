@@ -1,0 +1,20 @@
+{
+  "name": "nebula-calc-babel-es6",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calculadora responsiva desarrollada con ECMAScript 6+ y Babel.",
+  "scripts": {
+    "build": "babel src --out-dir dist",
+    "watch": "babel src --out-dir dist --watch"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.29.7",
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
